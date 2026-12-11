@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "default": "daf-vietnam",
+  "servers": [
+    {
+      "id": "daf-vietnam",
+      "name": "DAF Vietnam",
+      "host": "lieugiai.ddnsfree.com",
+      "port": 6112
+    },
+    {
+      "id": "daf-lan",
+      "name": "DAF LAN",
+      "host": "192.168.1.129",
+      "port": 6112
+    }
+  ]
+}
